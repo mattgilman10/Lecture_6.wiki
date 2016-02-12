@@ -2,7 +2,7 @@ Welcome to the Lecture_6 wiki!
 
 Class Exercise. 
 
-## What do these do?
+##### What do these do?
 
 mkdir Test; //Makes a new directory
 
